@@ -22,6 +22,8 @@ One Python file, standard library only. Each frame is drawn with 24-bit ANSI col
 git clone https://github.com/SUDARSHANCHAUDHARI/PythonASCIINewYearFireworksTerminal.git
 cd PythonASCIINewYearFireworksTerminal
 python3 fireworks.py
+python3 fireworks.py --finale   # start with the finale
+python3 fireworks.py --frame    # run the show 4 seconds, print one plain-text frame and exit
 ```
 
 ## Keys
