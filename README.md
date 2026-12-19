@@ -24,18 +24,38 @@ cd PythonASCIINewYearFireworksTerminal
 python3 fireworks.py
 python3 fireworks.py --finale   # start with the finale
 python3 fireworks.py --frame    # run the show 4 seconds, print one plain-text frame and exit
+python3 fireworks.py --version
 ```
+
+`--t N` sets how many seconds `--frame` runs before it prints (default 4, at most 60).
 
 ## Keys
 
 - `F` finale
 - `Space` pause
-- `Q` or `Esc` quit
+- `Q`, `Esc` or `Ctrl-C` quit
+
+Arrow keys and other keys do nothing. Resize the window any time; the picture follows.
 
 ## Requirements
 
-- Python 3, standard library only. Nothing to install.
-- A terminal with truecolor (24-bit) support, such as iTerm2, Kitty, WezTerm or Windows Terminal.
+- Python 3.9 or newer (tested on 3.9, 3.11 and 3.15), standard library only. Nothing to install.
+- A real terminal on stdin and stdout. Piped or redirected output stops with an error; use `--frame` for that.
+- A terminal with truecolor (24-bit) support, such as iTerm2, Kitty, WezTerm or Windows Terminal. The default macOS Terminal.app has no truecolor, so the colours look wrong there.
+
+## Exit codes
+
+- `0` quit with `Q`, `Esc` or `Ctrl-C`, or `--frame` printed
+- `2` bad arguments, or not running in a terminal
+- `143` / `129` stopped by `SIGTERM` / `SIGHUP`. The terminal is put back first.
+
+## Tests
+
+```sh
+python3 -m unittest -v
+```
+
+They check the show against numbers from the web page's simulation, key handling and real pseudo-terminal runs. No network needed.
 
 ## License
 
