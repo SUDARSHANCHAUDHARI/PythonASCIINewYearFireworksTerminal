@@ -1,5 +1,7 @@
 # PythonASCIINewYearFireworksTerminal
 
+**Project page:** https://newyearfireworks.py.sudarshantechlabs.com
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-black)
 
 > New Year's night fireworks drawn in coloured ASCII letters in your terminal. Shells rise over a city river and burst into peonies, willows, rings and crackling stars.
