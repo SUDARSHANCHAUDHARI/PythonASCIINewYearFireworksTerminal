@@ -1,6 +1,6 @@
 # PythonASCIINewYearFireworksTerminal
 
-**Project page:** https://newyearfireworks.py.sudarshantechlabs.com
+**Project page:** https://newyearfireworks-py.sudarshantechlabs.com
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-black)
 
