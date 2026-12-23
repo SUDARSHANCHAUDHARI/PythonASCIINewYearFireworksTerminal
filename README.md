@@ -8,6 +8,13 @@
 
 PythonASCIINewYearFireworksTerminal is the terminal twin of [ThreeJSASCIINewYearFireworks](https://github.com/SUDARSHANCHAUDHARI/ThreeJSASCIINewYearFireworks). Fireworks launch on their own over a night skyline, burst in several classic shapes and glow in the river below.
 
+## Screenshots
+
+![PythonASCIINewYearFireworksTerminal screenshot 1](screenshots/screenshot-1.jpg)
+![PythonASCIINewYearFireworksTerminal screenshot 2](screenshots/screenshot-2.jpg)
+![PythonASCIINewYearFireworksTerminal screenshot 3](screenshots/screenshot-3.jpg)
+![PythonASCIINewYearFireworksTerminal screenshot 4](screenshots/screenshot-4.jpg)
+
 ## Overview
 
 One Python file, standard library only. Each frame is drawn with 24-bit ANSI colour, one letter per terminal cell, picked by brightness from the same 17-step ramp as the three.js version.
